@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app">
+  <h1>Budget Tracker</h1>
+
+  <div class="form">
+    <input type="text" id="description" placeholder="Description">
+    <input type="number" id="amount" placeholder="Amount">
+    <select id="type">
+      <option value="">Type</option>
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+    <button id="add">Add</button>
+  </div>
+
+  <div class="summary">
+    <div>Income: ₹ <span id="income">0</span></div>
+    <div>Expense: ₹ <span id="expense">0</span></div>
+    <div>Balance: ₹ <span id="balance">0</span></div>
+  </div>
+
+  <div class="filter">
+    <select id="filter">
+      <option value="all">All</option>
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+  </div>
+
+  <ul id="transactions"></ul>
+
+  <canvas id="chart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
